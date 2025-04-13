@@ -6,7 +6,7 @@ This mod enhances greatly and enables for character creation, the physical defec
 ***
 
 ## Guides
-* Features
+* [Features](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/Features)
 * File and Class Guide
 
 ***
