@@ -5,3 +5,8 @@ This mod enhances greatly and enables for character creation, the physical defec
 **_Total refactoring of the entire mod. Damage scaling, class names, and almost every feature of this mod has been redone, with a massive list of new additions and outright changes._**
 
 ***
+## Pages
+- Features
+- File and Class Guide
+
+***
