@@ -1,4 +1,8 @@
-[Home](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki) - [Features](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/Features) - [File and Class Guide](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/File-and-Class-Guide)
+
+***
+> **[Home](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki) - [Features](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/Features) - [File and Class Guide](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/File-and-Class-Guide)**
+***
+
 ## Contributing
 
 If you have any ideas to improve the mod, or want to contribute to the [experimental branch](https://https://github.com/hyd-n-plyn-syt/Gigantism-Plus/tree/experimental), feel free to let me know or make a request! This mod has primarily been tested by myself and UnderDoug, so please report any issues, and we'll work to resolve them!
