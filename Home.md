@@ -1,16 +1,14 @@
-This modification for Caves of Qud enhances greatly and enables for character creation, the physical defect _Gigantism_. It retains it's base game functionality with a few tweaks here and there, while introducing **many** new mechanics. With this mod, _Gigantism_ can be improved with mutation points and rapid advancement, and interacts with base game mutations and everything added by this mod in various ways. There are a ton of features under the hood since we're trying to entirely flesh out Gigantism as a feature that feels like it's a part of Caves of Qud.
+This collaborative modification for _**[Caves of Qud](https://store.steampowered.com/app/333640/Caves_of_Qud/)**_ enhances greatly and enables for character creation, the physical defect Gigantism. It retains all of it's base game functionality while introducing _**MANY**_ new mechanics. With this mod, Gigantism can be improved with mutation points, is subject to rapid advancement like standard mutations, and interacts with base game mutations and everything added by this mod in various ways.
 
 ## Recent Updates
-**_Total refactoring of the entire mod. Damage scaling, class names, and almost every feature of this mod has been redone, with a massive list of new additions and outright changes._**
-> **You can read up on all of the changes [here](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/activity) in great detail, along with upcoming changes.**
+**_Total refactoring of the entire mod from bottom to top, since top to bottom never makes sense. Damage scaling, class names, and almost every feature of this mod has been redone with sanity and ease of integration in mind, with a massive list of new additions and outright changes that include Gigantism related Factions and Cybernetics. Read below on the new wiki based on Github for further details!_**
+> **You can read up on all of the changes in the Github activity log for the Gigantism Plus [here](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/activity) in much greater detail, along with upcoming changes from all of the other branches of the mod that are currently in development.**
 
 ***
 
 ## Guides
 * **[Features](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/Features)**
+* **[Upcoming Features](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/Upcoming-Features)**
 * **[Modder's Guide](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/Modder's-Guide)**
 
 ***
-## To-Do List
-- Settle on damage for the natural weapons.
-- Finish secret events and objects.
