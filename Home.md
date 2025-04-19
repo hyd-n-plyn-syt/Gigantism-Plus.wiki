@@ -8,7 +8,7 @@ This modification for Caves of Qud enhances greatly and enables for character cr
 
 ## Guides
 * **[Features](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/Features)**
-* **[File and Class Guide](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/File-and-Class-Guide)**
+* **[Modder's Guide](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/Modder's-Guide)**
 
 ***
 ## To-Do List
