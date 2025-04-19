@@ -1,6 +1,6 @@
 
 ***
-> **[Home](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki) - [Features](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/Features) - [File and Class Guide](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/File-and-Class-Guide)**
+> **[Home](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki) - [Features](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/Features) - [Modder's Guide](https://github.com/hyd-n-plyn-syt/Gigantism-Plus/wiki/Modder's-Guide)**
 ***
 
 ## Contributing
